@@ -86,6 +86,7 @@ Libraries, engines and datasets that are worth knowing when you work with room a
 - [python-acoustics](https://github.com/python-acoustics/python-acoustics) - The original library for acousticians: octave bands, weighting, room acoustics parameters per ISO 3382, atmospheric absorption. No longer maintained, see acoustic-toolbox.
 - [tmm](https://github.com/rinaldipp/tmm) - Transfer matrix toolbox for multilayer absorbers: porous layers, air cavities, membranes, perforated and slotted panels, with normal, angular and diffuse incidence absorption. Predicts curves from a build-up; it does not replace a measurement.
 - [Porous Absorber Calculator](https://github.com/ChrisWhealy/porous_absorber) - Browser calculator in Rust and WebAssembly for rigid-backed porous absorbers, slotted, perforated and microperforated panels, with the physics documented per device type.
+- [Quiet-Limit](https://github.com/nazeeh111/Quiet-Limit) - How manufacturing tolerances change the minimum thickness of an acoustic absorber: continuous bounds, checked CAD, and a blinded test protocol (physical results pending).
 - [stipa](https://github.com/zawi01/stipa) - MATLAB implementation of the speech transmission index for public address per IEC 60268-16, generating the test signal and computing STI by the direct method.
 - [acoustic_reliefs](https://github.com/mickey1356/acoustic_reliefs) - Optimisation of diffuser surface reliefs from ETH Zurich, published at SIGGRAPH Asia.
 
